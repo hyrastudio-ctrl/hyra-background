@@ -1,2 +1,2 @@
 # hyra-background
-Background cataloh HYRA STUDIO
+Background catalog HYRA STUDIO
